@@ -4,7 +4,7 @@ Category : Heap / Priority Queue  ->  Scheduling / Two Heaps
 Link     : https://leetcode.com/problems/task-scheduler/
 Problem  : CPU runs one task per time unit; the same task needs n units of cooldown. Return the least total time.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 10_heap_priority_queue/163_task_scheduler.py
 """
 

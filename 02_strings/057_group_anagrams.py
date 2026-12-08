@@ -4,7 +4,7 @@ Category : Strings  ->  Counting / Frequency
 Link     : https://leetcode.com/problems/group-anagrams/
 Problem  : Group the strings that are anagrams of each other.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/057_group_anagrams.py
 """
 

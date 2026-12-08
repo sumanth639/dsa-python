@@ -4,7 +4,7 @@ Category : Graphs  ->  Graph Traversal / Cycle / Topo Sort
 Link     : https://leetcode.com/problems/find-the-town-judge/
 Problem  : Find the town judge: trusted by everyone else, trusts nobody. Return their label or -1.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/175_find_the_town_judge.py
 """
 

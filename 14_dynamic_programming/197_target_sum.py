@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Knapsack / Subset Sum
 Link     : https://leetcode.com/problems/target-sum/
 Problem  : Put + or - before every number so the expression equals target. Count the ways.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/197_target_sum.py
 """
 

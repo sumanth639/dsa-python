@@ -4,7 +4,7 @@ Category : Trie  ->  Prefix Trees
 Link     : https://leetcode.com/problems/longest-word-in-dictionary/
 Problem  : Return the longest word that can be built one letter at a time from other words in the list (ties -> alphabetically smallest).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 11_trie/233_longest_word_in_dictionary.py
 """
 

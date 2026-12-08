@@ -4,7 +4,7 @@ Category : Heap / Priority Queue  ->  Scheduling / Two Heaps
 Link     : https://leetcode.com/problems/find-median-from-data-stream/
 Problem  : Design MedianFinder: addNum(num) and findMedian() on a growing stream of numbers.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 10_heap_priority_queue/165_find_median_from_data_stream.py
 """
 

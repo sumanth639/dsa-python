@@ -4,7 +4,7 @@ Category : Strings  ->  Counting / Frequency
 Link     : https://leetcode.com/problems/ransom-note/
 Problem  : Can ransomNote be built from the letters of magazine (each letter used once)?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/055_ransom_note.py
 """
 

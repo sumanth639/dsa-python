@@ -4,7 +4,7 @@ Category : Strings  ->  Counting / Frequency
 Link     : https://leetcode.com/problems/first-unique-character-in-a-string/
 Problem  : Return the index of the first character that appears only once (or -1).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/056_first_unique_character_in_a_string.py
 """
 

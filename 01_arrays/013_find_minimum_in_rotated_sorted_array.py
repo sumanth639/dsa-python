@@ -4,7 +4,7 @@ Category : Arrays  ->  Searching (Binary Search)
 Link     : https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
 Problem  : Find the minimum element of a rotated sorted array (no duplicates).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/013_find_minimum_in_rotated_sorted_array.py
 """
 

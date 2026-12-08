@@ -4,7 +4,7 @@ Category : Graphs  ->  Shortest Path / MST
 Link     : https://leetcode.com/problems/min-cost-to-connect-all-points/
 Problem  : Connect all 2D points with the minimum total Manhattan-distance cost (Minimum Spanning Tree).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/187_min_cost_to_connect_all_points_mst.py
 """
 

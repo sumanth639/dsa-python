@@ -4,7 +4,7 @@ Category : Arrays  ->  Searching (Binary Search)
 Link     : https://leetcode.com/problems/search-insert-position/
 Problem  : In a sorted array return the index of target, or the index where it would be inserted.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/011_search_insert_position.py
 """
 

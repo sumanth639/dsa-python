@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Grid / Constraint Search
 Link     : https://leetcode.com/problems/word-search/
 Problem  : Does the word exist in the grid by moving to adjacent cells (up/down/left/right), without reusing a cell?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/128_word_search.py
 """
 

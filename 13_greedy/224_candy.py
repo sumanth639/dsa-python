@@ -4,7 +4,7 @@ Category : Greedy  ->  Greedy Choice / Scheduling
 Link     : https://leetcode.com/problems/candy/
 Problem  : Give every child at least 1 candy; a child with a higher rating than a neighbour must get more candy than that neighbour. Minimum total candies?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 13_greedy/224_candy.py
 """
 

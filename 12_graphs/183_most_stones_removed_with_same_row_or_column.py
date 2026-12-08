@@ -4,7 +4,7 @@ Category : Graphs  ->  Union Find (DSU)
 Link     : https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/
 Problem  : Stones sit at grid points. A stone can be removed if another stone shares its row or column. Max stones removable?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/183_most_stones_removed_with_same_row_or_column.py
 """
 

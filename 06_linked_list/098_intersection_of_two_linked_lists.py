@@ -4,7 +4,7 @@ Category : Linked List  ->  Merge / Sort / Misc
 Link     : https://leetcode.com/problems/intersection-of-two-linked-lists/
 Problem  : Return the node where two linked lists intersect (or None).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/098_intersection_of_two_linked_lists.py
 """
 

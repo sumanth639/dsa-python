@@ -4,7 +4,7 @@ Category : Trees  ->  BFS / Level Order
 Link     : https://leetcode.com/problems/minimum-depth-of-binary-tree/
 Problem  : Return the minimum depth (shortest path from the root down to a LEAF node).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/145_minimum_depth_of_binary_tree.py
 """
 

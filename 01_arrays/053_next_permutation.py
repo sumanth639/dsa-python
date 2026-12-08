@@ -4,7 +4,7 @@ Category : Arrays  ->  Matrix / In-place
 Link     : https://leetcode.com/problems/next-permutation/
 Problem  : Rearrange nums into the next lexicographically greater permutation (or the smallest if none).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/053_next_permutation.py
 """
 

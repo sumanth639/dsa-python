@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Queue / Deque
 Link     : https://leetcode.com/problems/design-circular-queue/
 Problem  : Design a circular queue of fixed size k (enQueue, deQueue, Front, Rear, isEmpty, isFull).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/117_design_circular_queue.py
 """
 

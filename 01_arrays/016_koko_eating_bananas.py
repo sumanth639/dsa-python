@@ -4,7 +4,7 @@ Category : Arrays  ->  Searching (Binary Search)
 Link     : https://leetcode.com/problems/koko-eating-bananas/
 Problem  : Find the minimum eating speed k (bananas/hour) so Koko finishes all piles within h hours.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/016_koko_eating_bananas.py
 """
 

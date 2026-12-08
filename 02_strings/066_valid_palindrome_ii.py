@@ -4,7 +4,7 @@ Category : Strings  ->  Two Pointers
 Link     : https://leetcode.com/problems/valid-palindrome-ii/
 Problem  : Can the string become a palindrome after deleting AT MOST one character?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/066_valid_palindrome_ii.py
 """
 

@@ -4,7 +4,7 @@ Category : Trees  ->  DFS Traversals & Properties
 Link     : https://leetcode.com/problems/binary-tree-inorder-traversal/
 Problem  : Return the inorder traversal (left, root, right) of a binary tree.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/132_binary_tree_inorder_traversal.py
 """
 

@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Monotonic Stack
 Link     : https://leetcode.com/problems/remove-k-digits/
 Problem  : Remove k digits from a number string so the remaining number is the smallest possible.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/113_remove_k_digits.py
 """
 

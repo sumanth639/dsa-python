@@ -4,7 +4,7 @@ Category : Linked List  ->  Merge / Sort / Misc
 Link     : https://leetcode.com/problems/remove-duplicates-from-sorted-list/
 Problem  : Delete duplicates from a sorted linked list so each value appears once.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/097_remove_duplicates_from_sorted_list.py
 """
 

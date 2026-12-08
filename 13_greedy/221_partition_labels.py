@@ -4,7 +4,7 @@ Category : Greedy  ->  Greedy Choice / Scheduling
 Link     : https://leetcode.com/problems/partition-labels/
 Problem  : Partition a string into as many parts as possible so each letter appears in at most one part. Return the part sizes.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 13_greedy/221_partition_labels.py
 """
 

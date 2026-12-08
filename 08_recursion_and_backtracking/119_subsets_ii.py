@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Subsets / Combinations
 Link     : https://leetcode.com/problems/subsets-ii/
 Problem  : Return all unique subsets of an array that may contain duplicates.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/119_subsets_ii.py
 """
 

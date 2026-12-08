@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Subsequence / String DP
 Link     : https://leetcode.com/problems/regular-expression-matching/
 Problem  : Implement regular expression matching with '.' (any one char) and '*' (zero or more of the previous char) for the WHOLE string.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/212_regular_expression_matching.py
 """
 

@@ -4,7 +4,7 @@ Category : Graphs  ->  Graph Traversal / Cycle / Topo Sort
 Link     : https://leetcode.com/problems/course-schedule-ii/
 Problem  : Return an order in which you can take all courses (prerequisite pairs [course, mustTakeFirst]); [] if impossible.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/178_course_schedule_ii.py
 """
 

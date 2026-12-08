@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Subsequence / String DP
 Link     : https://leetcode.com/problems/longest-increasing-subsequence/
 Problem  : Return the length of the longest strictly increasing subsequence.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/205_longest_increasing_subsequence.py
 """
 

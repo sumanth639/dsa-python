@@ -4,7 +4,7 @@ Category : Arrays  ->  Two Pointers
 Link     : https://leetcode.com/problems/remove-duplicates-from-sorted-array/
 Problem  : Remove duplicates from a sorted array in-place and return the new length k.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/021_remove_duplicates_from_sorted_array.py
 """
 

@@ -4,7 +4,7 @@ Category : Strings  ->  Sliding Window
 Link     : https://leetcode.com/problems/longest-repeating-character-replacement/
 Problem  : Replace at most k letters to make the longest run of one repeated letter. Return its length.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/071_longest_repeating_character_replacement.py
 """
 

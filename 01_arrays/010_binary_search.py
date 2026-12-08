@@ -4,7 +4,7 @@ Category : Arrays  ->  Searching (Binary Search)
 Link     : https://leetcode.com/problems/binary-search/
 Problem  : Given a sorted array, return the index of target or -1 if it is not present.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/010_binary_search.py
 """
 

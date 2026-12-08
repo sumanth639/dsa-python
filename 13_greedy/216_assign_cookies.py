@@ -4,7 +4,7 @@ Category : Greedy  ->  Greedy Choice / Scheduling
 Link     : https://leetcode.com/problems/assign-cookies/
 Problem  : Child i needs a cookie of size >= g[i]. Cookie j has size s[j]. Each cookie goes to at most one child. Maximise the number of satisfied children.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 13_greedy/216_assign_cookies.py
 """
 

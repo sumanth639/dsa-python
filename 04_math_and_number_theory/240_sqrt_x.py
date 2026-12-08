@@ -4,7 +4,7 @@ Category : Math & Number Theory  ->  Number Basics / Primes / Power
 Link     : https://leetcode.com/problems/sqrtx/
 Problem  : Return the integer square root of x (rounded down) without using a built-in sqrt.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 04_math_and_number_theory/240_sqrt_x.py
 """
 

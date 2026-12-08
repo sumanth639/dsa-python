@@ -4,7 +4,7 @@ Category : Strings  ->  Parsing / Simulation
 Link     : https://leetcode.com/problems/string-to-integer-atoi/
 Problem  : Implement atoi: convert a string to a 32-bit signed integer (skip spaces, handle sign, stop at non-digits, clamp).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/077_string_to_integer_atoi.py
 """
 

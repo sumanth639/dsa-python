@@ -4,7 +4,7 @@ Category : Arrays  ->  Sorting & Intervals
 Link     : https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/
 Problem  : Balloons are intervals on the x-axis. An arrow at x bursts all balloons covering x. Find the fewest arrows.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/046_minimum_arrows_to_burst_balloons.py
 """
 

@@ -4,7 +4,7 @@ Category : Graphs  ->  Shortest Path / MST
 Link     : https://leetcode.com/problems/cheapest-flights-within-k-stops/
 Problem  : Cheapest price from src to dst using at most k stops (flights are [from, to, price]); -1 if impossible.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/185_cheapest_flights_within_k_stops_bellman_ford.py
 """
 

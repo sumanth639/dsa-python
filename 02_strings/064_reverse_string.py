@@ -4,7 +4,7 @@ Category : Strings  ->  Two Pointers
 Link     : https://leetcode.com/problems/reverse-string/
 Problem  : Reverse a list of characters in-place.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/064_reverse_string.py
 """
 

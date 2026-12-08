@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  1D / Fibonacci Style
 Link     : https://leetcode.com/problems/min-cost-climbing-stairs/
 Problem  : cost[i] is the price of stepping ON stair i. Start at stair 0 or 1, climb 1 or 2 steps, reach the top (past the last stair) as cheaply as possible.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/190_min_cost_climbing_stairs.py
 """
 

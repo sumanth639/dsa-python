@@ -4,7 +4,7 @@ Category : Arrays  ->  Sliding Window
 Link     : https://leetcode.com/problems/fruit-into-baskets/
 Problem  : Pick up fruit from consecutive trees but carry only 2 fruit types. Return the max fruits collected.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/033_fruit_into_baskets.py
 """
 

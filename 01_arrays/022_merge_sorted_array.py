@@ -4,7 +4,7 @@ Category : Arrays  ->  Two Pointers
 Link     : https://leetcode.com/problems/merge-sorted-array/
 Problem  : Merge sorted nums2 into sorted nums1 in-place (nums1 has m real values then n empty slots).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/022_merge_sorted_array.py
 """
 

@@ -4,7 +4,7 @@ Category : Arrays  ->  Counting / Frequency (HashMap)
 Link     : https://leetcode.com/problems/contains-duplicate/
 Problem  : Return True if any value appears at least twice in the array.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/002_contains_duplicate.py
 """
 

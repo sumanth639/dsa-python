@@ -4,7 +4,7 @@ Category : Bit Manipulation  ->  Bit Tricks
 Link     : https://leetcode.com/problems/missing-number/
 Problem  : nums holds n distinct numbers from 0..n. Find the one number missing from the range.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 05_bit_manipulation/228_missing_number.py
 """
 

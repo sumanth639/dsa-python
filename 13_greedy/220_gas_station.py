@@ -4,7 +4,7 @@ Category : Greedy  ->  Greedy Choice / Scheduling
 Link     : https://leetcode.com/problems/gas-station/
 Problem  : Gas stations on a circle. Return the index to start from to complete one full lap (or -1).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 13_greedy/220_gas_station.py
 """
 

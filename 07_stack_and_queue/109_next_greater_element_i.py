@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Monotonic Stack
 Link     : https://leetcode.com/problems/next-greater-element-i/
 Problem  : For each number in nums1 (a subset of nums2) find the next greater element to its right in nums2 (else -1).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/109_next_greater_element_i.py
 """
 

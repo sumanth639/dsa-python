@@ -4,7 +4,7 @@ Category : Math & Number Theory  ->  Number Basics / Primes / Power
 Link     : https://leetcode.com/problems/count-primes/
 Problem  : Count the prime numbers strictly less than n.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 04_math_and_number_theory/243_count_primes_sieve.py
 """
 

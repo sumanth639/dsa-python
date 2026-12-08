@@ -1,8 +1,8 @@
 """
 rename_topics.py - puts the topic folders in learning order (01_, 02_, ...).
 
-How to run (open a terminal inside the "python" folder):
-    python rename_topics.py
+How to run (open a terminal at the repository root):
+    python3 rename_topics.py
 
 Safe to run twice: folders that are already renamed are skipped.
 It also fixes the "How to run" paths written inside each solution file.
@@ -44,7 +44,11 @@ for i, name in enumerate(ORDER, start=1):
         fp = os.path.join(new_path, fn)
         with open(fp, encoding="utf-8") as f:
             text = f.read()
-        fixed = text.replace(f"python3 {name}/", f"python3 {new}/")
+        fixed = text.replace(
+            'How to run (open a terminal inside the "python" folder):',
+            "How to run (open a terminal at the repository root):",
+        )
+        fixed = fixed.replace(f"python3 {name}/", f"python3 {new}/")
         if fixed != text:
             with open(fp, "w", encoding="utf-8", newline="") as f:
                 f.write(fixed)

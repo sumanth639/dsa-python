@@ -4,7 +4,7 @@ Category : Trees  ->  BFS / Level Order
 Link     : https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
 Problem  : Level order traversal in zigzag: left-to-right on one level, right-to-left on the next, and so on.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/147_binary_tree_zigzag_level_order_traversal.py
 """
 

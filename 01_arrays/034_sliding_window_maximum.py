@@ -4,7 +4,7 @@ Category : Arrays  ->  Sliding Window
 Link     : https://leetcode.com/problems/sliding-window-maximum/
 Problem  : For every window of size k, return the maximum value in that window.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/034_sliding_window_maximum.py
 """
 

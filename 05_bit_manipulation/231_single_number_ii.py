@@ -4,7 +4,7 @@ Category : Bit Manipulation  ->  Bit Tricks
 Link     : https://leetcode.com/problems/single-number-ii/
 Problem  : Every number appears THREE times except one that appears once. Find the single one.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 05_bit_manipulation/231_single_number_ii.py
 """
 

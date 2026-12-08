@@ -4,7 +4,7 @@ Category : Math & Number Theory  ->  Number Basics / Primes / Power
 Link     : https://leetcode.com/problems/powx-n/
 Problem  : Compute x raised to the power n (n may be negative).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 04_math_and_number_theory/244_pow_x_n_fast_exponentiation.py
 """
 

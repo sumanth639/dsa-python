@@ -4,7 +4,7 @@ Category : Arrays  ->  Sorting & Intervals
 Link     : https://leetcode.com/problems/kth-largest-element-in-an-array/
 Problem  : Find the kth largest element in an unsorted array.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/047_kth_largest_element_in_an_array_quickselect.py
 """
 

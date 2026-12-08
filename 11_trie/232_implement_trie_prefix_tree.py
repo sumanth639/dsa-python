@@ -4,7 +4,7 @@ Category : Trie  ->  Prefix Trees
 Link     : https://leetcode.com/problems/implement-trie-prefix-tree/
 Problem  : Implement a Trie (prefix tree) with insert(word), search(word) and startsWith(prefix).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 11_trie/232_implement_trie_prefix_tree.py
 """
 

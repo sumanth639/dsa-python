@@ -4,7 +4,7 @@ Category : Arrays  ->  Prefix Sum / Kadane
 Link     : https://leetcode.com/problems/range-sum-query-immutable/
 Problem  : Design a class that answers many sumRange(left, right) queries on a fixed array.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/037_range_sum_query_immutable.py
 """
 

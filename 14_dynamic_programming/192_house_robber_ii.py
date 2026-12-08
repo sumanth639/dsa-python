@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  1D / Fibonacci Style
 Link     : https://leetcode.com/problems/house-robber-ii/
 Problem  : Same as House Robber, but the houses form a CIRCLE (first and last are adjacent).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/192_house_robber_ii.py
 """
 

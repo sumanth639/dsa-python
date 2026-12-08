@@ -4,7 +4,7 @@ Category : Linked List  ->  Reversal
 Link     : https://leetcode.com/problems/palindrome-linked-list/
 Problem  : Is the linked list a palindrome?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/086_palindrome_linked_list.py
 """
 

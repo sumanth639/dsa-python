@@ -4,7 +4,7 @@ Category : Graphs  ->  BFS / DFS on Grid
 Link     : https://leetcode.com/problems/word-ladder/
 Problem  : Find the length of the shortest word-ladder from beginWord to endWord (change one letter at a time, every step must be in wordList).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/173_word_ladder.py
 """
 

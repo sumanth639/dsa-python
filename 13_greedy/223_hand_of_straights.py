@@ -4,7 +4,7 @@ Category : Greedy  ->  Greedy Choice / Scheduling
 Link     : https://leetcode.com/problems/hand-of-straights/
 Problem  : Can the cards be rearranged into groups of groupSize consecutive numbers?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 13_greedy/223_hand_of_straights.py
 """
 

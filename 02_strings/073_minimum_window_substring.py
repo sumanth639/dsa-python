@@ -4,7 +4,7 @@ Category : Strings  ->  Sliding Window
 Link     : https://leetcode.com/problems/minimum-window-substring/
 Problem  : Find the smallest substring of s that contains every character of t (with multiplicity).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/073_minimum_window_substring.py
 """
 

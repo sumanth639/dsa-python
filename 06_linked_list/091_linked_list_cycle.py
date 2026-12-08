@@ -4,7 +4,7 @@ Category : Linked List  ->  Fast & Slow Pointers
 Link     : https://leetcode.com/problems/linked-list-cycle/
 Problem  : Detect whether a linked list contains a cycle.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/091_linked_list_cycle.py
 """
 

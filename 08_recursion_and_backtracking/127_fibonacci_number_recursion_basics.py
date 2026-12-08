@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Grid / Constraint Search
 Link     : https://leetcode.com/problems/fibonacci-number/
 Problem  : Return the nth Fibonacci number (F0 = 0, F1 = 1, F(n) = F(n-1) + F(n-2)).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/127_fibonacci_number_recursion_basics.py
 """
 

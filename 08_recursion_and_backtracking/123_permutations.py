@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Permutations / Generation
 Link     : https://leetcode.com/problems/permutations/
 Problem  : Return all permutations of an array of distinct numbers.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/123_permutations.py
 """
 

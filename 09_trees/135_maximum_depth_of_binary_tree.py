@@ -4,7 +4,7 @@ Category : Trees  ->  DFS Traversals & Properties
 Link     : https://leetcode.com/problems/maximum-depth-of-binary-tree/
 Problem  : Return the maximum depth (number of nodes on the longest root-to-leaf path).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/135_maximum_depth_of_binary_tree.py
 """
 

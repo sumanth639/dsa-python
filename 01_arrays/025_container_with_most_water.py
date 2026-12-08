@@ -4,7 +4,7 @@ Category : Arrays  ->  Two Pointers
 Link     : https://leetcode.com/problems/container-with-most-water/
 Problem  : Pick two vertical lines that, with the x-axis, hold the most water. Return that area.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/025_container_with_most_water.py
 """
 

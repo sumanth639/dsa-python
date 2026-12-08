@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Permutations / Generation
 Link     : https://leetcode.com/problems/permutations-ii/
 Problem  : Return all UNIQUE permutations of an array that may contain duplicates.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/124_permutations_ii.py
 """
 

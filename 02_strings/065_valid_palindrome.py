@@ -4,7 +4,7 @@ Category : Strings  ->  Two Pointers
 Link     : https://leetcode.com/problems/valid-palindrome/
 Problem  : Is the string a palindrome when we ignore case and non-alphanumeric characters?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/065_valid_palindrome.py
 """
 

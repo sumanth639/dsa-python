@@ -4,7 +4,7 @@ Category : Graphs  ->  BFS / DFS on Grid
 Link     : https://leetcode.com/problems/max-area-of-island/
 Problem  : Return the area (number of cells) of the largest island in a binary grid.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/168_max_area_of_island.py
 """
 

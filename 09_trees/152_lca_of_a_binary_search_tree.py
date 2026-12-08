@@ -4,7 +4,7 @@ Category : Trees  ->  Binary Search Tree
 Link     : https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/
 Problem  : Find the lowest common ancestor (LCA) of two nodes in a binary SEARCH tree.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/152_lca_of_a_binary_search_tree.py
 """
 

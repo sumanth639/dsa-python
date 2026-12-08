@@ -4,7 +4,7 @@ Category : Trees  ->  Binary Search Tree
 Link     : https://leetcode.com/problems/delete-node-in-a-bst/
 Problem  : Delete the node with the given key from a BST and return the (possibly new) root.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/154_delete_node_in_a_bst.py
 """
 

@@ -4,7 +4,7 @@ Category : Graphs  ->  BFS / DFS on Grid
 Link     : https://leetcode.com/problems/01-matrix/
 Problem  : For every cell return the distance to the nearest 0 (moving up/down/left/right).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/170_01_matrix.py
 """
 

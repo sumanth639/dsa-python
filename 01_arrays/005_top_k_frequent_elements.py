@@ -4,7 +4,7 @@ Category : Arrays  ->  Counting / Frequency (HashMap)
 Link     : https://leetcode.com/problems/top-k-frequent-elements/
 Problem  : Return the k most frequent elements of the array (any order).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/005_top_k_frequent_elements.py
 """
 

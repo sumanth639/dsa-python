@@ -4,7 +4,7 @@ Category : Graphs  ->  Graph Traversal / Cycle / Topo Sort
 Link     : https://leetcode.com/problems/find-if-path-exists-in-graph/
 Problem  : Is there a valid path from source to destination in an undirected graph given as an edge list?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/174_find_if_path_exists_in_graph.py
 """
 

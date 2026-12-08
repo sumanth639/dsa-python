@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Basic Stack
 Link     : https://leetcode.com/problems/evaluate-reverse-polish-notation/
 Problem  : Evaluate an arithmetic expression given in Reverse Polish Notation.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/107_evaluate_reverse_polish_notation.py
 """
 

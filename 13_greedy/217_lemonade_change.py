@@ -4,7 +4,7 @@ Category : Greedy  ->  Greedy Choice / Scheduling
 Link     : https://leetcode.com/problems/lemonade-change/
 Problem  : Lemonade costs 5. Customers pay with 5, 10 or 20 bills, in order. Can you give correct change to everyone?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 13_greedy/217_lemonade_change.py
 """
 

@@ -4,7 +4,7 @@ Category : Trees  ->  DFS Traversals & Properties
 Link     : https://leetcode.com/problems/symmetric-tree/
 Problem  : Is a binary tree a mirror image of itself (symmetric around its centre)?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/138_symmetric_tree.py
 """
 

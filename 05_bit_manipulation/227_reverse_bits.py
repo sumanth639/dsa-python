@@ -4,7 +4,7 @@ Category : Bit Manipulation  ->  Bit Tricks
 Link     : https://leetcode.com/problems/reverse-bits/
 Problem  : Reverse the bits of a 32-bit unsigned integer.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 05_bit_manipulation/227_reverse_bits.py
 """
 

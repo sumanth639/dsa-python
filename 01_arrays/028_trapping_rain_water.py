@@ -4,7 +4,7 @@ Category : Arrays  ->  Two Pointers
 Link     : https://leetcode.com/problems/trapping-rain-water/
 Problem  : Given bar heights, compute how much rain water is trapped between the bars.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/028_trapping_rain_water.py
 """
 

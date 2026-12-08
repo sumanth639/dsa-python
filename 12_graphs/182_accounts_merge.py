@@ -4,7 +4,7 @@ Category : Graphs  ->  Union Find (DSU)
 Link     : https://leetcode.com/problems/accounts-merge/
 Problem  : Merge accounts that share at least one email. Return each merged account as [name, sorted emails...].
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/182_accounts_merge.py
 """
 

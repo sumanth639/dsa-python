@@ -4,7 +4,7 @@ Category : Linked List  ->  Fast & Slow Pointers
 Link     : https://leetcode.com/problems/reorder-list/
 Problem  : Reorder L0 -> L1 -> ... -> Ln into L0 -> Ln -> L1 -> Ln-1 -> L2 -> ... (in-place).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/094_reorder_list.py
 """
 

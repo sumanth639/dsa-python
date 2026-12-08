@@ -4,7 +4,7 @@ Category : Strings  ->  Searching / Pattern Matching
 Link     : https://leetcode.com/problems/repeated-substring-pattern/
 Problem  : Can the string be built by repeating one of its substrings two or more times?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/062_repeated_substring_pattern.py
 """
 

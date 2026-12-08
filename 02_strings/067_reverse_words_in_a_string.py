@@ -4,7 +4,7 @@ Category : Strings  ->  Two Pointers
 Link     : https://leetcode.com/problems/reverse-words-in-a-string/
 Problem  : Reverse the order of the words in a string (trim extra spaces).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/067_reverse_words_in_a_string.py
 """
 

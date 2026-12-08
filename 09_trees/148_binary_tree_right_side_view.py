@@ -4,7 +4,7 @@ Category : Trees  ->  BFS / Level Order
 Link     : https://leetcode.com/problems/binary-tree-right-side-view/
 Problem  : Return the values you can see when looking at the tree from its right side (top to bottom).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/148_binary_tree_right_side_view.py
 """
 

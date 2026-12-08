@@ -4,7 +4,7 @@ Category : Trees  ->  Binary Search Tree
 Link     : https://leetcode.com/problems/validate-binary-search-tree/
 Problem  : Is a binary tree a valid binary search tree?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/150_validate_binary_search_tree.py
 """
 

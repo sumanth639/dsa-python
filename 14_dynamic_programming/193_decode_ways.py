@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  1D / Fibonacci Style
 Link     : https://leetcode.com/problems/decode-ways/
 Problem  : Count the ways to decode a digit string where 1->A, 2->B, ... 26->Z.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/193_decode_ways.py
 """
 

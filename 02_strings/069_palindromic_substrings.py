@@ -4,7 +4,7 @@ Category : Strings  ->  Two Pointers
 Link     : https://leetcode.com/problems/palindromic-substrings/
 Problem  : Count how many substrings of s are palindromes.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/069_palindromic_substrings.py
 """
 

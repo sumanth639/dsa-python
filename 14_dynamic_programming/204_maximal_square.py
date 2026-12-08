@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Grid / 2D DP
 Link     : https://leetcode.com/problems/maximal-square/
 Problem  : Find the largest square containing only '1's in a binary matrix and return its AREA.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/204_maximal_square.py
 """
 

@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Grid / Constraint Search
 Link     : https://leetcode.com/problems/n-queens/
 Problem  : Place n queens on an n x n board so that no two queens attack each other. Return all solutions.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/130_n_queens.py
 """
 

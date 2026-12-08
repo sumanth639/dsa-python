@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Permutations / Generation
 Link     : https://leetcode.com/problems/generate-parentheses/
 Problem  : Generate all valid combinations of n pairs of parentheses.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/126_generate_parentheses.py
 """
 

@@ -4,7 +4,7 @@ Category : Math & Number Theory  ->  Number Basics / Primes / Power
 Link     : https://leetcode.com/problems/reverse-integer/
 Problem  : Reverse the digits of a 32-bit signed integer; return 0 if the result overflows.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 04_math_and_number_theory/242_reverse_integer.py
 """
 

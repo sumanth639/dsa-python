@@ -4,7 +4,7 @@ Category : Strings  ->  Sliding Window
 Link     : https://leetcode.com/problems/longest-substring-without-repeating-characters/
 Problem  : Length of the longest substring with no repeating characters.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/070_longest_substring_without_repeating_characters.py
 """
 

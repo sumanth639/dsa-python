@@ -4,7 +4,7 @@ Category : Heap / Priority Queue  ->  Top-K Elements
 Link     : https://leetcode.com/problems/kth-largest-element-in-a-stream/
 Problem  : Design a class that keeps the kth largest element of a stream; add(val) returns it.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 10_heap_priority_queue/158_kth_largest_element_in_a_stream.py
 """
 

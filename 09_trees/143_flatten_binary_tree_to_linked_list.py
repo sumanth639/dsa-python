@@ -4,7 +4,7 @@ Category : Trees  ->  DFS Traversals & Properties
 Link     : https://leetcode.com/problems/flatten-binary-tree-to-linked-list/
 Problem  : Flatten a binary tree into a linked list in-place (using the right pointers, in preorder).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/143_flatten_binary_tree_to_linked_list.py
 """
 

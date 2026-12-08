@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Subsets / Combinations
 Link     : https://leetcode.com/problems/combinations/
 Problem  : Return all combinations of k numbers chosen from 1..n.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/120_combinations.py
 """
 

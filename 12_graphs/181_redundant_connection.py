@@ -4,7 +4,7 @@ Category : Graphs  ->  Union Find (DSU)
 Link     : https://leetcode.com/problems/redundant-connection/
 Problem  : A tree with n nodes had ONE extra edge added. Return the edge that can be removed so it becomes a tree again (the last such edge in the input).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/181_redundant_connection.py
 """
 

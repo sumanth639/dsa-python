@@ -4,7 +4,7 @@ Category : Trees  ->  Binary Search Tree
 Link     : https://leetcode.com/problems/kth-smallest-element-in-a-bst/
 Problem  : Return the kth smallest value in a binary search tree (1-indexed).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/151_kth_smallest_element_in_a_bst.py
 """
 

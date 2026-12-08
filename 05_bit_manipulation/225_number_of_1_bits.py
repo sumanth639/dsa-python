@@ -4,7 +4,7 @@ Category : Bit Manipulation  ->  Bit Tricks
 Link     : https://leetcode.com/problems/number-of-1-bits/
 Problem  : Count the number of 1 bits in the binary form of an unsigned integer (Hamming weight).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 05_bit_manipulation/225_number_of_1_bits.py
 """
 

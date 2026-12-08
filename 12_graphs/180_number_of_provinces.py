@@ -4,7 +4,7 @@ Category : Graphs  ->  Union Find (DSU)
 Link     : https://leetcode.com/problems/number-of-provinces/
 Problem  : Given an n x n matrix where isConnected[i][j] = 1 means cities i and j are directly connected, count the provinces (groups).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/180_number_of_provinces.py
 """
 

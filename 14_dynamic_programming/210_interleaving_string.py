@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Subsequence / String DP
 Link     : https://leetcode.com/problems/interleaving-string/
 Problem  : Is s3 formed by interleaving s1 and s2 (keeping the order of each)?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/210_interleaving_string.py
 """
 

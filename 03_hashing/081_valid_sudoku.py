@@ -4,7 +4,7 @@ Category : Hashing  ->  Design with HashMap / HashSet
 Link     : https://leetcode.com/problems/valid-sudoku/
 Problem  : Check whether a 9x9 Sudoku board is valid (no repeated digit in a row, column or 3x3 box).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 03_hashing/081_valid_sudoku.py
 """
 

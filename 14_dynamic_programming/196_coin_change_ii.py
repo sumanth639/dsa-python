@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Knapsack / Subset Sum
 Link     : https://leetcode.com/problems/coin-change-ii/
 Problem  : Count the combinations of coins (unlimited supply) that make up the amount. Order does not matter.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/196_coin_change_ii.py
 """
 

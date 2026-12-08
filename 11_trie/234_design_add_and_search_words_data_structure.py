@@ -4,7 +4,7 @@ Category : Trie  ->  Prefix Trees
 Link     : https://leetcode.com/problems/design-add-and-search-words-data-structure/
 Problem  : Design a dictionary: addWord(word) and search(pattern) where '.' in the pattern matches any one letter.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 11_trie/234_design_add_and_search_words_data_structure.py
 """
 

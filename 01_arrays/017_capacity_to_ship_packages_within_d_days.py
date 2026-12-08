@@ -4,7 +4,7 @@ Category : Arrays  ->  Searching (Binary Search)
 Link     : https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/
 Problem  : Find the least ship capacity so all packages (in order) are shipped within D days.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/017_capacity_to_ship_packages_within_d_days.py
 """
 

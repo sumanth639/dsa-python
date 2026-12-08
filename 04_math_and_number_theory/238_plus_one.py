@@ -4,7 +4,7 @@ Category : Math & Number Theory  ->  Number Basics / Primes / Power
 Link     : https://leetcode.com/problems/plus-one/
 Problem  : A number is stored as an array of digits (most significant first). Add one to it.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 04_math_and_number_theory/238_plus_one.py
 """
 

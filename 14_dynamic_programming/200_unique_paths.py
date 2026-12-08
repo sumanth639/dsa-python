@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Grid / 2D DP
 Link     : https://leetcode.com/problems/unique-paths/
 Problem  : A robot moves only right or down on an m x n grid from the top-left to the bottom-right. Count the paths.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/200_unique_paths.py
 """
 

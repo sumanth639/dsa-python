@@ -4,7 +4,7 @@ Category : Arrays  ->  Counting / Frequency (HashMap)
 Link     : https://leetcode.com/problems/first-missing-positive/
 Problem  : Find the smallest missing positive integer in an unsorted array, in O(n) time and O(1) extra space.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/009_first_missing_positive.py
 """
 

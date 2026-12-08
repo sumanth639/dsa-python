@@ -4,7 +4,7 @@ Category : Strings  ->  Sliding Window
 Link     : https://leetcode.com/problems/permutation-in-string/
 Problem  : Does s2 contain a permutation of s1 as a substring?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/072_permutation_in_string.py
 """
 

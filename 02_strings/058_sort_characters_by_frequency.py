@@ -4,7 +4,7 @@ Category : Strings  ->  Counting / Frequency
 Link     : https://leetcode.com/problems/sort-characters-by-frequency/
 Problem  : Sort the characters of a string by frequency (most frequent first).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/058_sort_characters_by_frequency.py
 """
 

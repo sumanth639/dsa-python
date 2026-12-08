@@ -4,7 +4,7 @@ Category : Greedy  ->  Greedy Choice / Scheduling
 Link     : https://leetcode.com/problems/valid-parenthesis-string/
 Problem  : A string of '(', ')' and '*' ('*' can be '(', ')' or empty). Is it a valid parenthesis string?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 13_greedy/222_valid_parenthesis_string.py
 """
 

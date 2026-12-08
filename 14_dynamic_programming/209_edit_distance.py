@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Subsequence / String DP
 Link     : https://leetcode.com/problems/edit-distance/
 Problem  : Minimum number of operations (insert, delete, replace a character) to turn word1 into word2.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/209_edit_distance.py
 """
 

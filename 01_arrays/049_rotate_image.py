@@ -4,7 +4,7 @@ Category : Arrays  ->  Matrix / In-place
 Link     : https://leetcode.com/problems/rotate-image/
 Problem  : Rotate an n x n matrix 90 degrees clockwise, in-place.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/049_rotate_image.py
 """
 

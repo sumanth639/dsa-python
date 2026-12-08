@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  1D / Fibonacci Style
 Link     : https://leetcode.com/problems/house-robber/
 Problem  : Houses in a row hold money; you cannot rob two adjacent houses. Maximise the money.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/191_house_robber.py
 """
 

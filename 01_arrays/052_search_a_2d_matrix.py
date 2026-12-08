@@ -4,7 +4,7 @@ Category : Arrays  ->  Matrix / In-place
 Link     : https://leetcode.com/problems/search-a-2d-matrix/
 Problem  : Search target in a matrix whose rows are sorted and each row starts after the previous row ends.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/052_search_a_2d_matrix.py
 """
 

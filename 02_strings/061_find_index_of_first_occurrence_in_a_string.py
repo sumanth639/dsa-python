@@ -4,7 +4,7 @@ Category : Strings  ->  Searching / Pattern Matching
 Link     : https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/
 Problem  : Return the index of the first occurrence of needle in haystack, or -1.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/061_find_index_of_first_occurrence_in_a_string.py
 """
 

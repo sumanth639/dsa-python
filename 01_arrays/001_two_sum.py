@@ -4,7 +4,7 @@ Category : Arrays  ->  Counting / Frequency (HashMap)
 Link     : https://leetcode.com/problems/two-sum/
 Problem  : Return the indices of the two numbers in nums that add up to target.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/001_two_sum.py
 """
 

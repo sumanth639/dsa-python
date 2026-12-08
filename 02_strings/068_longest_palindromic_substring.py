@@ -4,7 +4,7 @@ Category : Strings  ->  Two Pointers
 Link     : https://leetcode.com/problems/longest-palindromic-substring/
 Problem  : Return the longest palindromic substring of s.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/068_longest_palindromic_substring.py
 """
 

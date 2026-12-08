@@ -4,7 +4,7 @@ Category : Hashing  ->  Design with HashMap / HashSet
 Link     : https://leetcode.com/problems/insert-delete-getrandom-o1/
 Problem  : Design a set with insert, remove and getRandom, all in average O(1).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 03_hashing/083_insert_delete_getrandom_o_1.py
 """
 

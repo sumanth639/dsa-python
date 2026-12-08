@@ -4,7 +4,7 @@ Category : Strings  ->  Parsing / Simulation
 Link     : https://leetcode.com/problems/roman-to-integer/
 Problem  : Convert a Roman numeral string to an integer.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/074_roman_to_integer.py
 """
 

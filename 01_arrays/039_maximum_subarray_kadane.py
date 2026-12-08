@@ -4,7 +4,7 @@ Category : Arrays  ->  Prefix Sum / Kadane
 Link     : https://leetcode.com/problems/maximum-subarray/
 Problem  : Find the contiguous subarray with the largest sum and return that sum.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/039_maximum_subarray_kadane.py
 """
 

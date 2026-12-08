@@ -4,7 +4,7 @@ Category : Trees  ->  Construction / LCA / Serialize
 Link     : https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
 Problem  : Design an algorithm to serialize a binary tree to a string and deserialize it back.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/157_serialize_and_deserialize_binary_tree.py
 """
 

@@ -4,7 +4,7 @@ Category : Arrays  ->  Prefix Sum / Kadane
 Link     : https://leetcode.com/problems/contiguous-array/
 Problem  : Binary array: find the longest contiguous subarray with an equal number of 0s and 1s.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/042_contiguous_array.py
 """
 

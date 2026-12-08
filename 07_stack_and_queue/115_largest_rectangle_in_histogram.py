@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Monotonic Stack
 Link     : https://leetcode.com/problems/largest-rectangle-in-histogram/
 Problem  : Find the area of the largest rectangle in a histogram.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/115_largest_rectangle_in_histogram.py
 """
 

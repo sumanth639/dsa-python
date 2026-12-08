@@ -4,7 +4,7 @@ Category : Linked List  ->  Merge / Sort / Misc
 Link     : https://leetcode.com/problems/sort-list/
 Problem  : Sort a linked list in ascending order (aim for O(n log n)).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/100_sort_list.py
 """
 

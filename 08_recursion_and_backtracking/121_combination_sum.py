@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Subsets / Combinations
 Link     : https://leetcode.com/problems/combination-sum/
 Problem  : Find all unique combinations of candidates (each usable unlimited times) that add up to target.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/121_combination_sum.py
 """
 

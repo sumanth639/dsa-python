@@ -4,7 +4,7 @@ Category : Graphs  ->  Graph Traversal / Cycle / Topo Sort
 Link     : https://leetcode.com/problems/is-graph-bipartite/
 Problem  : Can the graph's nodes be split into two groups so every edge connects the two groups (bipartite)?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/179_is_graph_bipartite.py
 """
 

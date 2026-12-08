@@ -4,7 +4,7 @@ Category : Arrays  ->  Sliding Window
 Link     : https://leetcode.com/problems/subarrays-with-k-different-integers/
 Problem  : Count subarrays that contain exactly k different integers.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/035_subarrays_with_k_different_integers.py
 """
 

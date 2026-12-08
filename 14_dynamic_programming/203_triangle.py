@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Grid / 2D DP
 Link     : https://leetcode.com/problems/triangle/
 Problem  : Find the minimum path sum from the top of a triangle to the bottom (move to adjacent numbers on the row below).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/203_triangle.py
 """
 

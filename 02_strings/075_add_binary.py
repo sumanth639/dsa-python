@@ -4,7 +4,7 @@ Category : Strings  ->  Parsing / Simulation
 Link     : https://leetcode.com/problems/add-binary/
 Problem  : Add two binary strings and return their sum as a binary string.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/075_add_binary.py
 """
 

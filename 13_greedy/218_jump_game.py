@@ -4,7 +4,7 @@ Category : Greedy  ->  Greedy Choice / Scheduling
 Link     : https://leetcode.com/problems/jump-game/
 Problem  : nums[i] is the maximum jump length from index i. Can you reach the last index?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 13_greedy/218_jump_game.py
 """
 

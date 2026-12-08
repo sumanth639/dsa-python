@@ -4,7 +4,7 @@ Category : Math & Number Theory  ->  Number Basics / Primes / Power
 Link     : https://leetcode.com/problems/palindrome-number/
 Problem  : Is an integer a palindrome (reads the same forwards and backwards)?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 04_math_and_number_theory/237_palindrome_number.py
 """
 

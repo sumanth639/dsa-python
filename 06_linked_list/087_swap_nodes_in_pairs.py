@@ -4,7 +4,7 @@ Category : Linked List  ->  Reversal
 Link     : https://leetcode.com/problems/swap-nodes-in-pairs/
 Problem  : Swap every two adjacent nodes of a linked list (change links, not just values).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/087_swap_nodes_in_pairs.py
 """
 

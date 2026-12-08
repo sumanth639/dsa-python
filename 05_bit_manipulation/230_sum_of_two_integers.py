@@ -4,7 +4,7 @@ Category : Bit Manipulation  ->  Bit Tricks
 Link     : https://leetcode.com/problems/sum-of-two-integers/
 Problem  : Add two integers WITHOUT using the + or - operators.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 05_bit_manipulation/230_sum_of_two_integers.py
 """
 

@@ -1,7 +1,7 @@
 """
 run_all.py - runs every Python solution and tells you if a file crashed.
 
-How to run (from inside the "python" folder):
+How to run (from the repository root):
     python3 run_all.py            # run everything
     python3 run_all.py trees      # run only the "trees" folder
 """

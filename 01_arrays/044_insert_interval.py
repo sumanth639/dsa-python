@@ -4,7 +4,7 @@ Category : Arrays  ->  Sorting & Intervals
 Link     : https://leetcode.com/problems/insert-interval/
 Problem  : Insert a new interval into a sorted, non-overlapping list and merge if needed.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/044_insert_interval.py
 """
 

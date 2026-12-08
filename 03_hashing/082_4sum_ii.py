@@ -4,7 +4,7 @@ Category : Hashing  ->  Design with HashMap / HashSet
 Link     : https://leetcode.com/problems/4sum-ii/
 Problem  : Count tuples (i, j, k, l) with nums1[i] + nums2[j] + nums3[k] + nums4[l] == 0.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 03_hashing/082_4sum_ii.py
 """
 

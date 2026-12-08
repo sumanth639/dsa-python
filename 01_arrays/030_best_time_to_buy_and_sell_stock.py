@@ -4,7 +4,7 @@ Category : Arrays  ->  Sliding Window
 Link     : https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
 Problem  : Prices[i] is the stock price on day i. Buy once, sell later - return the maximum profit.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/030_best_time_to_buy_and_sell_stock.py
 """
 

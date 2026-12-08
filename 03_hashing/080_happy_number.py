@@ -4,7 +4,7 @@ Category : Hashing  ->  Design with HashMap / HashSet
 Link     : https://leetcode.com/problems/happy-number/
 Problem  : Repeatedly replace a number by the sum of the squares of its digits. Does it reach 1 (happy)?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 03_hashing/080_happy_number.py
 """
 

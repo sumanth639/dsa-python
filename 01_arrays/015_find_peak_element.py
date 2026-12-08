@@ -4,7 +4,7 @@ Category : Arrays  ->  Searching (Binary Search)
 Link     : https://leetcode.com/problems/find-peak-element/
 Problem  : Return the index of any peak element (strictly greater than its neighbours). Must be O(log n).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/015_find_peak_element.py
 """
 

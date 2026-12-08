@@ -4,7 +4,7 @@ Category : Linked List  ->  Fast & Slow Pointers
 Link     : https://leetcode.com/problems/remove-nth-node-from-end-of-list/
 Problem  : Remove the nth node from the END of the list and return the head.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/093_remove_nth_node_from_end_of_list.py
 """
 

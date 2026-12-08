@@ -4,7 +4,7 @@ Category : Heap / Priority Queue  ->  Top-K Elements
 Link     : https://leetcode.com/problems/last-stone-weight/
 Problem  : Repeatedly smash the two heaviest stones; return the weight of the last stone (or 0).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 10_heap_priority_queue/159_last_stone_weight.py
 """
 

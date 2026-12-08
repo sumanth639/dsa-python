@@ -4,7 +4,7 @@ Category : Arrays  ->  Counting / Frequency (HashMap)
 Link     : https://leetcode.com/problems/longest-consecutive-sequence/
 Problem  : Return the length of the longest run of consecutive integers (order in array does not matter).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/007_longest_consecutive_sequence.py
 """
 

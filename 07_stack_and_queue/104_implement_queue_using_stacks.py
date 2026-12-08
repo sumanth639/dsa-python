@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Basic Stack
 Link     : https://leetcode.com/problems/implement-queue-using-stacks/
 Problem  : Implement a FIFO queue (push, pop, peek, empty) using only stacks.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/104_implement_queue_using_stacks.py
 """
 

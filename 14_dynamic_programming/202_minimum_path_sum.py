@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Grid / 2D DP
 Link     : https://leetcode.com/problems/minimum-path-sum/
 Problem  : Find the path (moving only right/down) from top-left to bottom-right with the smallest sum of cell values.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/202_minimum_path_sum.py
 """
 

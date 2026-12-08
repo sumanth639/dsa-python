@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Basic Stack
 Link     : https://leetcode.com/problems/decode-string/
 Problem  : Decode a string like 3[a2[c]] -> accaccacc  (k[encoded] means repeat encoded k times).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/108_decode_string.py
 """
 

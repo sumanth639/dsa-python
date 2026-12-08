@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Knapsack / Subset Sum
 Link     : https://leetcode.com/problems/coin-change/
 Problem  : Fewest coins needed to make an amount (unlimited coins of each kind); -1 if impossible.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/195_coin_change.py
 """
 

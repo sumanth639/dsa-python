@@ -4,7 +4,7 @@ Category : Graphs  ->  Shortest Path / MST
 Link     : https://leetcode.com/problems/path-with-minimum-effort/
 Problem  : Walk from top-left to bottom-right of a height grid. Effort of a route = the biggest height difference between consecutive cells. Minimise it.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/186_path_with_minimum_effort.py
 """
 

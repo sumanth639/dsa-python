@@ -4,7 +4,7 @@ Category : Trees  ->  DFS Traversals & Properties
 Link     : https://leetcode.com/problems/invert-binary-tree/
 Problem  : Invert (mirror) a binary tree: swap the left and right child of every node.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/136_invert_binary_tree.py
 """
 

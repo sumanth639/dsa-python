@@ -4,7 +4,7 @@ Category : Math & Number Theory  ->  Number Basics / Primes / Power
 Link     : https://leetcode.com/problems/excel-sheet-column-number/
 Problem  : Convert an Excel column title (A, B, ..., Z, AA, AB, ...) to its column number.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 04_math_and_number_theory/239_excel_sheet_column_number.py
 """
 

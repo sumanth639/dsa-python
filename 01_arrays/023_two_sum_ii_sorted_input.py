@@ -4,7 +4,7 @@ Category : Arrays  ->  Two Pointers
 Link     : https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
 Problem  : In a sorted array find two numbers adding to target. Return their 1-based indices.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/023_two_sum_ii_sorted_input.py
 """
 

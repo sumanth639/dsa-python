@@ -4,7 +4,7 @@ Category : Arrays  ->  Searching (Binary Search)
 Link     : https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
 Problem  : In a sorted array return the first and last index of target, or [-1, -1].
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/014_find_first_and_last_position_of_element.py
 """
 

@@ -4,7 +4,7 @@ Category : Arrays  ->  Matrix / In-place
 Link     : https://leetcode.com/problems/spiral-matrix/
 Problem  : Return all elements of a matrix in spiral order.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/050_spiral_matrix.py
 """
 

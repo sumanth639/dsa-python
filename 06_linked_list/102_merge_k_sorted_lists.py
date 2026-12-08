@@ -4,7 +4,7 @@ Category : Linked List  ->  Merge / Sort / Misc
 Link     : https://leetcode.com/problems/merge-k-sorted-lists/
 Problem  : Merge k sorted linked lists into one sorted list.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/102_merge_k_sorted_lists.py
 """
 

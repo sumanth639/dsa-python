@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Stock Series
 Link     : https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/
 Problem  : Unlimited transactions, but after you SELL you must wait one day (cooldown) before buying again. Max profit?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/214_best_time_to_buy_and_sell_stock_with_cooldown.py
 """
 

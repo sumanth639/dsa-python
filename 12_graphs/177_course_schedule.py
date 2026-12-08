@@ -4,7 +4,7 @@ Category : Graphs  ->  Graph Traversal / Cycle / Topo Sort
 Link     : https://leetcode.com/problems/course-schedule/
 Problem  : Can you finish all courses given prerequisite pairs [course, mustTakeFirst]? (i.e. is the graph free of cycles?)
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/177_course_schedule.py
 """
 

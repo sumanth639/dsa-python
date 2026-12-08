@@ -4,7 +4,7 @@ Category : Graphs  ->  BFS / DFS on Grid
 Link     : https://leetcode.com/problems/number-of-islands/
 Problem  : Count the islands in a grid of '1' (land) and '0' (water); islands connect up/down/left/right.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/167_number_of_islands.py
 """
 

@@ -4,7 +4,7 @@ Category : Linked List  ->  Fast & Slow Pointers
 Link     : https://leetcode.com/problems/linked-list-cycle-ii/
 Problem  : Return the node where the cycle begins (or None if there is no cycle).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/092_linked_list_cycle_ii.py
 """
 

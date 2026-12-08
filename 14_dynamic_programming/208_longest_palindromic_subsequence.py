@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Subsequence / String DP
 Link     : https://leetcode.com/problems/longest-palindromic-subsequence/
 Problem  : Return the length of the longest palindromic SUBSEQUENCE of s.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/208_longest_palindromic_subsequence.py
 """
 

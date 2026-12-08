@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Basic Stack
 Link     : https://leetcode.com/problems/implement-stack-using-queues/
 Problem  : Implement a LIFO stack (push, pop, top, empty) using only queues.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/105_implement_stack_using_queues.py
 """
 

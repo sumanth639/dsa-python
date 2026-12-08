@@ -4,7 +4,7 @@ Category : Strings  ->  Searching / Pattern Matching
 Link     : https://leetcode.com/problems/shortest-palindrome/
 Problem  : Add the fewest characters IN FRONT of s to make it a palindrome; return the result.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/063_shortest_palindrome_kmp.py
 """
 

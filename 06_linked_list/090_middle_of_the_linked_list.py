@@ -4,7 +4,7 @@ Category : Linked List  ->  Fast & Slow Pointers
 Link     : https://leetcode.com/problems/middle-of-the-linked-list/
 Problem  : Return the middle node of a linked list (the second middle if there are two).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/090_middle_of_the_linked_list.py
 """
 

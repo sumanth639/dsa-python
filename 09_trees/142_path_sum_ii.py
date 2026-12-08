@@ -4,7 +4,7 @@ Category : Trees  ->  DFS Traversals & Properties
 Link     : https://leetcode.com/problems/path-sum-ii/
 Problem  : Return ALL root-to-leaf paths whose values add up to targetSum.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/142_path_sum_ii.py
 """
 

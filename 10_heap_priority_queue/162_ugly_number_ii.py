@@ -4,7 +4,7 @@ Category : Heap / Priority Queue  ->  Scheduling / Two Heaps
 Link     : https://leetcode.com/problems/ugly-number-ii/
 Problem  : Return the nth ugly number (a positive number whose only prime factors are 2, 3 and 5).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 10_heap_priority_queue/162_ugly_number_ii.py
 """
 

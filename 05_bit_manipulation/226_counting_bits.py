@@ -4,7 +4,7 @@ Category : Bit Manipulation  ->  Bit Tricks
 Link     : https://leetcode.com/problems/counting-bits/
 Problem  : For every i from 0 to n return the number of 1 bits in i.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 05_bit_manipulation/226_counting_bits.py
 """
 

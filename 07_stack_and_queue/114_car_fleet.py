@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Monotonic Stack
 Link     : https://leetcode.com/problems/car-fleet/
 Problem  : Cars drive to a target at different speeds and cannot pass each other. Count the fleets that arrive.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/114_car_fleet.py
 """
 

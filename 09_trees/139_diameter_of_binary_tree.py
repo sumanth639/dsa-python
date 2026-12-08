@@ -4,7 +4,7 @@ Category : Trees  ->  DFS Traversals & Properties
 Link     : https://leetcode.com/problems/diameter-of-binary-tree/
 Problem  : Return the diameter of a binary tree (the number of EDGES on the longest path between any two nodes).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/139_diameter_of_binary_tree.py
 """
 

@@ -4,7 +4,7 @@ Category : Arrays  ->  Prefix Sum / Kadane
 Link     : https://leetcode.com/problems/maximum-product-subarray/
 Problem  : Find the contiguous subarray with the largest PRODUCT and return that product.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/041_maximum_product_subarray.py
 """
 

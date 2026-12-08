@@ -4,7 +4,7 @@ Category : Trees  ->  DFS Traversals & Properties
 Link     : https://leetcode.com/problems/balanced-binary-tree/
 Problem  : Is a binary tree height-balanced (every node's subtree heights differ by at most 1)?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/140_balanced_binary_tree.py
 """
 

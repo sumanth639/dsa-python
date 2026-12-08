@@ -4,7 +4,7 @@ Category : Strings  ->  Counting / Frequency
 Link     : https://leetcode.com/problems/find-all-anagrams-in-a-string/
 Problem  : Return the start indices of all anagrams of p inside s.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/059_find_all_anagrams_in_a_string.py
 """
 

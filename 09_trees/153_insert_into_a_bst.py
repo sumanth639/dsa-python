@@ -4,7 +4,7 @@ Category : Trees  ->  Binary Search Tree
 Link     : https://leetcode.com/problems/insert-into-a-binary-search-tree/
 Problem  : Insert a value into a binary search tree and return the root.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/153_insert_into_a_bst.py
 """
 

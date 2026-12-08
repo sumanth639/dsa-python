@@ -4,7 +4,7 @@ Category : Graphs  ->  BFS / DFS on Grid
 Link     : https://leetcode.com/problems/pacific-atlantic-water-flow/
 Problem  : Water flows to neighbours of equal or lower height. Return cells that can reach BOTH the Pacific (top/left edges) and Atlantic (bottom/right edges).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/172_pacific_atlantic_water_flow.py
 """
 

@@ -4,7 +4,7 @@ Category : Arrays  ->  Searching (Binary Search)
 Link     : https://leetcode.com/problems/search-in-rotated-sorted-array/
 Problem  : Search target in a sorted array that was rotated at an unknown pivot. Return its index or -1.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/012_search_in_rotated_sorted_array.py
 """
 

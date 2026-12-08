@@ -4,7 +4,7 @@ Category : Greedy  ->  Greedy Choice / Scheduling
 Link     : https://leetcode.com/problems/jump-game-ii/
 Problem  : Return the MINIMUM number of jumps needed to reach the last index (you can always reach it).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 13_greedy/219_jump_game_ii.py
 """
 

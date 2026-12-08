@@ -4,7 +4,7 @@ Category : Linked List  ->  Merge / Sort / Misc
 Link     : https://leetcode.com/problems/add-two-numbers/
 Problem  : Two numbers are stored as linked lists with digits in REVERSE order. Return their sum as a list.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/099_add_two_numbers.py
 """
 

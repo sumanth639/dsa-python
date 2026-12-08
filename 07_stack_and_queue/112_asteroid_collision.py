@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Monotonic Stack
 Link     : https://leetcode.com/problems/asteroid-collision/
 Problem  : Asteroids move along a line (sign = direction, size = abs value). Smaller ones explode on collision. Return the survivors.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/112_asteroid_collision.py
 """
 

@@ -4,7 +4,7 @@ Category : Linked List  ->  Merge / Sort / Misc
 Link     : https://leetcode.com/problems/merge-two-sorted-lists/
 Problem  : Merge two sorted linked lists into one sorted list.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/096_merge_two_sorted_lists.py
 """
 

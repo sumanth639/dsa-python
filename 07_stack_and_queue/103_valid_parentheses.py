@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Basic Stack
 Link     : https://leetcode.com/problems/valid-parentheses/
 Problem  : Check that every bracket in the string ()[]{} is closed in the correct order.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/103_valid_parentheses.py
 """
 

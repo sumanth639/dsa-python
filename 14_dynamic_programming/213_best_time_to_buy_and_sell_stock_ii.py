@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Stock Series
 Link     : https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
 Problem  : Stock prices per day. You may buy and sell as many times as you like (one share at a time). Max profit?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/213_best_time_to_buy_and_sell_stock_ii.py
 """
 

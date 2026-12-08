@@ -4,7 +4,7 @@ Category : Strings  ->  Counting / Frequency
 Link     : https://leetcode.com/problems/valid-anagram/
 Problem  : Return True if t is an anagram of s (same letters, same counts).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/054_valid_anagram.py
 """
 

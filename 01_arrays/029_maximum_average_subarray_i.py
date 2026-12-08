@@ -4,7 +4,7 @@ Category : Arrays  ->  Sliding Window
 Link     : https://leetcode.com/problems/maximum-average-subarray-i/
 Problem  : Find the contiguous subarray of length k with the highest average; return that average.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/029_maximum_average_subarray_i.py
 """
 

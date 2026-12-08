@@ -4,7 +4,7 @@ Category : Linked List  ->  Reversal
 Link     : https://leetcode.com/problems/reverse-nodes-in-k-group/
 Problem  : Reverse the list in groups of k nodes (leave a final short group as it is).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/089_reverse_nodes_in_k_group.py
 """
 

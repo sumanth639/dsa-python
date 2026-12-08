@@ -4,7 +4,7 @@ Category : Graphs  ->  Graph Traversal / Cycle / Topo Sort
 Link     : https://leetcode.com/problems/clone-graph/
 Problem  : Deep-copy (clone) a connected undirected graph given a reference to one node.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/176_clone_graph.py
 """
 

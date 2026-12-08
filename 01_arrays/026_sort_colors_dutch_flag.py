@@ -4,7 +4,7 @@ Category : Arrays  ->  Two Pointers
 Link     : https://leetcode.com/problems/sort-colors/
 Problem  : Sort an array containing only 0, 1 and 2 in-place (no library sort).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/026_sort_colors_dutch_flag.py
 """
 

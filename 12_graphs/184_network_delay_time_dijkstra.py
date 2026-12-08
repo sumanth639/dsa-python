@@ -4,7 +4,7 @@ Category : Graphs  ->  Shortest Path / MST
 Link     : https://leetcode.com/problems/network-delay-time/
 Problem  : Signal travel times on a directed graph. Return how long until ALL nodes receive a signal sent from k (or -1).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/184_network_delay_time_dijkstra.py
 """
 

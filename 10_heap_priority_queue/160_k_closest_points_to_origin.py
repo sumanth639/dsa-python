@@ -4,7 +4,7 @@ Category : Heap / Priority Queue  ->  Top-K Elements
 Link     : https://leetcode.com/problems/k-closest-points-to-origin/
 Problem  : Return the k points closest to the origin (0, 0).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 10_heap_priority_queue/160_k_closest_points_to_origin.py
 """
 

@@ -4,7 +4,7 @@ Category : Trees  ->  DFS Traversals & Properties
 Link     : https://leetcode.com/problems/binary-tree-postorder-traversal/
 Problem  : Return the postorder traversal (left, right, root) of a binary tree.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/134_binary_tree_postorder_traversal.py
 """
 

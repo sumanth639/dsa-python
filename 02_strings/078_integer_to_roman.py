@@ -4,7 +4,7 @@ Category : Strings  ->  Parsing / Simulation
 Link     : https://leetcode.com/problems/integer-to-roman/
 Problem  : Convert an integer (1..3999) to a Roman numeral.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/078_integer_to_roman.py
 """
 

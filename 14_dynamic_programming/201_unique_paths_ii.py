@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Grid / 2D DP
 Link     : https://leetcode.com/problems/unique-paths-ii/
 Problem  : Same as Unique Paths, but some cells are obstacles (1) that cannot be stepped on.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/201_unique_paths_ii.py
 """
 

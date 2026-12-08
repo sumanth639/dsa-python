@@ -4,7 +4,7 @@ Category : Graphs  ->  Shortest Path / MST
 Link     : https://leetcode.com/problems/swim-in-rising-water/
 Problem  : Water rises over time; at time t you can swim through cells with elevation <= t. Least time to go from top-left to bottom-right?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/188_swim_in_rising_water.py
 """
 

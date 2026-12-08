@@ -4,7 +4,7 @@ Category : Trees  ->  Binary Search Tree
 Link     : https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/
 Problem  : Convert a sorted array into a height-balanced binary search tree.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/149_convert_sorted_array_to_bst.py
 """
 

@@ -4,7 +4,7 @@ Category : Arrays  ->  Sliding Window
 Link     : https://leetcode.com/problems/minimum-size-subarray-sum/
 Problem  : Return the minimal length of a contiguous subarray whose sum is >= target (0 if none).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/031_minimum_size_subarray_sum.py
 """
 

@@ -4,7 +4,7 @@ Category : Graphs  ->  BFS / DFS on Grid
 Link     : https://leetcode.com/problems/flood-fill/
 Problem  : Flood fill: starting at pixel (sr, sc), change its colour and all connected same-coloured pixels to a new colour.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/166_flood_fill.py
 """
 

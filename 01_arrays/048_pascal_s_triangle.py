@@ -4,7 +4,7 @@ Category : Arrays  ->  Matrix / In-place
 Link     : https://leetcode.com/problems/pascals-triangle/
 Problem  : Return the first numRows rows of Pascal's triangle.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/048_pascal_s_triangle.py
 """
 

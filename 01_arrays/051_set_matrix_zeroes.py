@@ -4,7 +4,7 @@ Category : Arrays  ->  Matrix / In-place
 Link     : https://leetcode.com/problems/set-matrix-zeroes/
 Problem  : If a cell is 0, set its entire row and column to 0 (in-place).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/051_set_matrix_zeroes.py
 """
 

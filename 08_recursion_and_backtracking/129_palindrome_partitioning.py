@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Grid / Constraint Search
 Link     : https://leetcode.com/problems/palindrome-partitioning/
 Problem  : Split a string into pieces so that EVERY piece is a palindrome. Return all possible splits.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/129_palindrome_partitioning.py
 """
 

@@ -4,7 +4,7 @@ Category : Arrays  ->  Sorting & Intervals
 Link     : https://leetcode.com/problems/non-overlapping-intervals/
 Problem  : Return the minimum number of intervals to remove so the rest do not overlap.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/045_non_overlapping_intervals.py
 """
 

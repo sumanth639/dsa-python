@@ -4,7 +4,7 @@ Category : Arrays  ->  Searching (Binary Search)
 Link     : https://leetcode.com/problems/split-array-largest-sum/
 Problem  : Split the array into k non-empty continuous parts so the largest part-sum is as small as possible.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/018_split_array_largest_sum.py
 """
 

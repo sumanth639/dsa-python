@@ -4,7 +4,7 @@ Category : Hashing  ->  Design with HashMap / HashSet
 Link     : https://leetcode.com/problems/lru-cache/
 Problem  : Design an LRU (Least Recently Used) cache with get and put in O(1).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 03_hashing/084_lru_cache.py
 """
 

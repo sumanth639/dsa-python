@@ -4,7 +4,7 @@ Category : Arrays  ->  Counting / Frequency (HashMap)
 Link     : https://leetcode.com/problems/subarray-sum-equals-k/
 Problem  : Count the continuous subarrays whose sum equals k.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/006_subarray_sum_equals_k.py
 """
 

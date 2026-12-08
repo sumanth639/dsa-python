@@ -4,7 +4,7 @@ Category : Graphs  ->  BFS / DFS on Grid
 Link     : https://leetcode.com/problems/rotting-oranges/
 Problem  : Grid: 0 empty, 1 fresh orange, 2 rotten. Each minute rot spreads to adjacent fresh oranges. Minutes until none fresh (or -1).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/169_rotting_oranges.py
 """
 

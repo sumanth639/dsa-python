@@ -4,7 +4,7 @@ Category : Arrays  ->  Sliding Window
 Link     : https://leetcode.com/problems/max-consecutive-ones-iii/
 Problem  : Binary array: you may flip at most k zeros to 1. Return the longest run of consecutive 1s.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/032_max_consecutive_ones_iii.py
 """
 

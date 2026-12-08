@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Knapsack / Subset Sum
 Link     : https://leetcode.com/problems/perfect-squares/
 Problem  : Fewest perfect squares (1, 4, 9, 16, ...) that add up to n.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/199_perfect_squares.py
 """
 

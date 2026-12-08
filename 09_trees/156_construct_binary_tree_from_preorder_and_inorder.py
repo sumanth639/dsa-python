@@ -4,7 +4,7 @@ Category : Trees  ->  Construction / LCA / Serialize
 Link     : https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
 Problem  : Build a binary tree from its preorder and inorder traversals.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/156_construct_binary_tree_from_preorder_and_inorder.py
 """
 

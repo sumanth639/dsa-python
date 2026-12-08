@@ -4,7 +4,7 @@ Category : Arrays  ->  Prefix Sum / Kadane
 Link     : https://leetcode.com/problems/running-sum-of-1d-array/
 Problem  : Return the running sum of the array: result[i] = nums[0] + ... + nums[i].
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/036_running_sum_of_1d_array.py
 """
 

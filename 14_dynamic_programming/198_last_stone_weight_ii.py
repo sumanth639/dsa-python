@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Knapsack / Subset Sum
 Link     : https://leetcode.com/problems/last-stone-weight-ii/
 Problem  : Smash stones in pairs (x <= y: both lose x, y becomes y - x). Return the smallest possible weight left at the end.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/198_last_stone_weight_ii.py
 """
 

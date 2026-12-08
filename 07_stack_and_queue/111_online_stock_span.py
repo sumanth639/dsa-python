@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Monotonic Stack
 Link     : https://leetcode.com/problems/online-stock-span/
 Problem  : Design StockSpanner: next(price) returns how many consecutive days (including today) the price was <= today's.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/111_online_stock_span.py
 """
 

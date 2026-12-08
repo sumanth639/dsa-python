@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  1D / Fibonacci Style
 Link     : https://leetcode.com/problems/climbing-stairs/
 Problem  : You climb a staircase of n steps taking 1 or 2 steps at a time. In how many distinct ways can you reach the top?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/189_climbing_stairs.py
 """
 

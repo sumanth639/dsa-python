@@ -4,7 +4,7 @@ Category : Trees  ->  DFS Traversals & Properties
 Link     : https://leetcode.com/problems/binary-tree-maximum-path-sum/
 Problem  : Find the maximum sum of any path in a binary tree (a path may start and end at any node).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/144_binary_tree_maximum_path_sum.py
 """
 

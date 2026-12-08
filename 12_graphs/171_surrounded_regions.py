@@ -4,7 +4,7 @@ Category : Graphs  ->  BFS / DFS on Grid
 Link     : https://leetcode.com/problems/surrounded-regions/
 Problem  : Flip every 'O' region that is completely surrounded by 'X' (regions touching the border stay).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 12_graphs/171_surrounded_regions.py
 """
 

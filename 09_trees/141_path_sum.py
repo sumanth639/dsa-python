@@ -4,7 +4,7 @@ Category : Trees  ->  DFS Traversals & Properties
 Link     : https://leetcode.com/problems/path-sum/
 Problem  : Is there a root-to-leaf path whose values add up to targetSum?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/141_path_sum.py
 """
 

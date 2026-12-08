@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Knapsack / Subset Sum
 Link     : https://leetcode.com/problems/partition-equal-subset-sum/
 Problem  : Can the array be split into two subsets with equal sum?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/194_partition_equal_subset_sum.py
 """
 

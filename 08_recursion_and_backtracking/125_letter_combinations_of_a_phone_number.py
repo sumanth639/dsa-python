@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Permutations / Generation
 Link     : https://leetcode.com/problems/letter-combinations-of-a-phone-number/
 Problem  : Given digits 2-9 (like a phone keypad), return all possible letter combinations.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/125_letter_combinations_of_a_phone_number.py
 """
 

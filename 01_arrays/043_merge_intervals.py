@@ -4,7 +4,7 @@ Category : Arrays  ->  Sorting & Intervals
 Link     : https://leetcode.com/problems/merge-intervals/
 Problem  : Merge all overlapping intervals and return the non-overlapping result.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/043_merge_intervals.py
 """
 

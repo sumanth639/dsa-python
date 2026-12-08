@@ -4,7 +4,7 @@ Category : Arrays  ->  Prefix Sum / Kadane
 Link     : https://leetcode.com/problems/product-of-array-except-self/
 Problem  : Return an array where answer[i] = product of all elements except nums[i] (no division).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/040_product_of_array_except_self.py
 """
 

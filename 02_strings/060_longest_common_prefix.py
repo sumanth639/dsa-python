@@ -4,7 +4,7 @@ Category : Strings  ->  Searching / Pattern Matching
 Link     : https://leetcode.com/problems/longest-common-prefix/
 Problem  : Find the longest common prefix among an array of strings.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/060_longest_common_prefix.py
 """
 

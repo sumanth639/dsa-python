@@ -4,7 +4,7 @@ Category : Recursion & Backtracking  ->  Grid / Constraint Search
 Link     : https://leetcode.com/problems/sudoku-solver/
 Problem  : Solve a 9x9 Sudoku puzzle (fill every '.' so each row, column and 3x3 box contains 1-9 once).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 08_recursion_and_backtracking/131_sudoku_solver.py
 """
 

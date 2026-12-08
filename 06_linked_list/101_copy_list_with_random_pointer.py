@@ -4,7 +4,7 @@ Category : Linked List  ->  Merge / Sort / Misc
 Link     : https://leetcode.com/problems/copy-list-with-random-pointer/
 Problem  : Deep-copy a linked list where every node also has a 'random' pointer to any node (or None).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/101_copy_list_with_random_pointer.py
 """
 

@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Stock Series
 Link     : https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/
 Problem  : Stock prices per day. You may complete at most TWO transactions (buy+sell pairs, no overlap). Max profit?
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/215_best_time_to_buy_and_sell_stock_iii.py
 """
 

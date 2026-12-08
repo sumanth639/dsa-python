@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Queue / Deque
 Link     : https://leetcode.com/problems/number-of-recent-calls/
 Problem  : Design RecentCounter: ping(t) returns how many pings happened in the last 3000 ms (inclusive).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/116_number_of_recent_calls.py
 """
 

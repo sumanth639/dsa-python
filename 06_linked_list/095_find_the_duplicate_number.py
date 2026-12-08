@@ -4,7 +4,7 @@ Category : Linked List  ->  Fast & Slow Pointers
 Link     : https://leetcode.com/problems/find-the-duplicate-number/
 Problem  : Array of n+1 numbers in range [1, n] has exactly one repeated number. Find it without modifying the array.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/095_find_the_duplicate_number.py
 """
 

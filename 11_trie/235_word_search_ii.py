@@ -4,7 +4,7 @@ Category : Trie  ->  Prefix Trees
 Link     : https://leetcode.com/problems/word-search-ii/
 Problem  : Find all words from a list that can be formed on a letter board by moving to adjacent cells (no cell reused in a word).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 11_trie/235_word_search_ii.py
 """
 

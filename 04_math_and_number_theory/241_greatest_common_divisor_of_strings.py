@@ -4,7 +4,7 @@ Category : Math & Number Theory  ->  Number Basics / Primes / Power
 Link     : https://leetcode.com/problems/greatest-common-divisor-of-strings/
 Problem  : Return the largest string x such that x divides both str1 and str2 (both are made of x repeated), or "".
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 04_math_and_number_theory/241_greatest_common_divisor_of_strings.py
 """
 

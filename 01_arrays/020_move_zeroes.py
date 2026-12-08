@@ -4,7 +4,7 @@ Category : Arrays  ->  Two Pointers
 Link     : https://leetcode.com/problems/move-zeroes/
 Problem  : Move all 0s to the end of the array in-place, keeping the order of the non-zero elements.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/020_move_zeroes.py
 """
 

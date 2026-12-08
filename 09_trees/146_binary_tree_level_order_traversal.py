@@ -4,7 +4,7 @@ Category : Trees  ->  BFS / Level Order
 Link     : https://leetcode.com/problems/binary-tree-level-order-traversal/
 Problem  : Return the level order traversal of a binary tree (list of values for each level, left to right).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 09_trees/146_binary_tree_level_order_traversal.py
 """
 

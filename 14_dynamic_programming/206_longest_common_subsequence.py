@@ -4,7 +4,7 @@ Category : Dynamic Programming  ->  Subsequence / String DP
 Link     : https://leetcode.com/problems/longest-common-subsequence/
 Problem  : Return the length of the longest common subsequence of two strings.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 14_dynamic_programming/206_longest_common_subsequence.py
 """
 

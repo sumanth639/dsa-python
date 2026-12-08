@@ -4,7 +4,7 @@ Category : Arrays  ->  Prefix Sum / Kadane
 Link     : https://leetcode.com/problems/find-pivot-index/
 Problem  : Find the leftmost index where the sum on its left equals the sum on its right (else -1).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/038_find_pivot_index.py
 """
 

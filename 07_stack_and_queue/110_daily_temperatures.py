@@ -4,7 +4,7 @@ Category : Stack & Queue  ->  Monotonic Stack
 Link     : https://leetcode.com/problems/daily-temperatures/
 Problem  : For each day, how many days until a warmer temperature? (0 if never)
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 07_stack_and_queue/110_daily_temperatures.py
 """
 

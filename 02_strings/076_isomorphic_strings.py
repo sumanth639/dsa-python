@@ -4,7 +4,7 @@ Category : Strings  ->  Parsing / Simulation
 Link     : https://leetcode.com/problems/isomorphic-strings/
 Problem  : Two strings are isomorphic if the characters of s can be replaced one-to-one to get t.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/076_isomorphic_strings.py
 """
 

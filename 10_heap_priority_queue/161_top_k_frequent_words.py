@@ -4,7 +4,7 @@ Category : Heap / Priority Queue  ->  Top-K Elements
 Link     : https://leetcode.com/problems/top-k-frequent-words/
 Problem  : Return the k most frequent words, sorted by frequency (ties broken alphabetically).
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 10_heap_priority_queue/161_top_k_frequent_words.py
 """
 

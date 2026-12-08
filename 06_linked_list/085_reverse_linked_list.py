@@ -4,7 +4,7 @@ Category : Linked List  ->  Reversal
 Link     : https://leetcode.com/problems/reverse-linked-list/
 Problem  : Reverse a singly linked list and return the new head.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 06_linked_list/085_reverse_linked_list.py
 """
 

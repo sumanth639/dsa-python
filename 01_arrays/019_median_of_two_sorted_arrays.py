@@ -4,7 +4,7 @@ Category : Arrays  ->  Searching (Binary Search)
 Link     : https://leetcode.com/problems/median-of-two-sorted-arrays/
 Problem  : Return the median of two sorted arrays in O(log(m+n)) time.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 01_arrays/019_median_of_two_sorted_arrays.py
 """
 

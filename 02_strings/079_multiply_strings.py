@@ -4,7 +4,7 @@ Category : Strings  ->  Parsing / Simulation
 Link     : https://leetcode.com/problems/multiply-strings/
 Problem  : Multiply two non-negative integers given as strings; return the product as a string.
 
-How to run (open a terminal inside the "python" folder):
+How to run (open a terminal at the repository root):
     python3 02_strings/079_multiply_strings.py
 """
 
